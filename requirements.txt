@@ -1,0 +1,6 @@
+pandas
+ipykernel
+altair[all]
+openai
+python-dotenv
+requests
